@@ -1,0 +1,37 @@
+NAME : Akhil T Stephen
+START_DATE : 15-09-2025
+END_DATE : 23-09-2025
+TITLE : Address Book
+DESCRIPTION : The address book helps user to manage their personal as well as professional contacts. The program allows user to create, 
+              visualise, edit, as well as delete contacts.
+SAMPLE INPUT & OUTPUT : 
+
+Address Book Menu:
+1. Create contact
+2. Search contact
+3. Edit contact
+4. Delete contact
+5. List all contacts
+6. Save contacts
+7. Exit
+
+Selected input -> 5
+
+Output ->
+INDEX      NAME                PHONE NUMBER          E-MAIL
+---------------------------------------------------------------------
+
+  1     Abhishek R              9061503562      abhishek@gmail.com
+
+  2     Balu R                  1061503566      leogoat@gmail.com
+
+  3     Cristiano               0707070707      cr7@gmail.com
+
+  4     Deepak Y                3061503563      deepakr@gmail.com
+
+  5     Ganesh W                6061503564      ganeshr@gmail.com
+
+  6     Leo M                   1010101010      leogoat@gmail.com
+  
+  7     Robert L                2061503567      roblewa@gmail.com
+
